@@ -1,0 +1,4 @@
+mvn compile -> BUILD SUCCESS
+mvn test -> Tests run: 2, Failures: 0, Errors: 0, Skipped: 0
+mvn package -> BUILD SUCCESS
+Average marks: 70.0
