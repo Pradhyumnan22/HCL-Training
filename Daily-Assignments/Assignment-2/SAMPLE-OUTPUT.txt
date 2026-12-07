@@ -1,0 +1,20 @@
+Passed students: 7
+Highest mark: 96
+Average mark: 65.00
+Search Meera: Meera (91, grade A)
+Search Unknown: No student found
+=== Student Performance Report ===
+Passed: 7/10
+Highest mark: 96
+Average mark: 65.00
+Students:
+- Asha (82, grade B)
+- Ravi (47, grade F)
+- Meera (91, grade A)
+- Kiran (55, grade E)
+- Nila (38, grade F)
+- Dev (74, grade C)
+- Ishaan (49, grade F)
+- Tara (68, grade D)
+- Arun (50, grade E)
+- Pooja (96, grade A)
