@@ -1,0 +1,25 @@
+Assignment 5 sample query outputs
+
+WHERE age >= 22: Ravi Kumar, Kiran Das, Dev Singh, Ishaan Ali, Arun Nair
+IN course_id (101, 104): Java Programming, Data Structures
+BETWEEN marks 50 AND 80: 6 matching enrollment rows
+LIKE student_name 'A%': Asha Rao, Arun Nair
+
+INNER JOIN sample:
+Asha Rao | Java Programming | 82
+Meera Shah | Database Systems | 88
+Pooja Iyer | Software Engineering | 96
+
+LEFT JOIN: all 10 students appear, including any student without an enrollment.
+
+Course-wise report:
+Java Programming | 4 | 73.50
+Database Systems | 3 | 64.00
+Data Structures | 3 | 66.00
+Web Development | 3 | 63.33
+Software Engineering | 2 | 82.00
+
+Transaction test:
+Before rollback: enrollment 3 marks = 100
+After ROLLBACK: enrollment 3 marks = 47
+After COMMIT test: enrollment 3 marks = 50
